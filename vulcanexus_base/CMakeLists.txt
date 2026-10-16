@@ -15,8 +15,8 @@
 cmake_minimum_required(VERSION 3.8)
 project(vulcanexus_base)
 
-set(vulcanexus_base_MAJOR_VERSION 5)
-set(vulcanexus_base_MINOR_VERSION 1)
+set(vulcanexus_base_MAJOR_VERSION 6)
+set(vulcanexus_base_MINOR_VERSION 0)
 set(vulcanexus_base_PATCH_VERSION 0)
 set(vulcanexus_base_MAJOR_VERSION
     ${vulcanexus_base_MAJOR_VERSION}.${vulcanexus_base_MINOR_VERSION}.${vulcanexus_base_PATCH_VERSION})
@@ -30,7 +30,7 @@ string(REPLACE ${PROJECT_NAME} "" VULCANEXUS_HOME ${VULCANEXUS_HOME})
 
 # HRI install script URL. Must be updated according ROS 2 distro
 set(HRI_INSTALL_SCRIPT_URL
-    "https://raw.githubusercontent.com/eProsima/agile-hri/refs/heads/kilted/install_hri.sh")
+    "https://raw.githubusercontent.com/eProsima/agile-hri/refs/heads/lyrical/install_hri.sh")
 set(EXTERNAL_SCRIPT_PATH "${CMAKE_CURRENT_BINARY_DIR}/install_hri.sh")
 file(DOWNLOAD
     "${HRI_INSTALL_SCRIPT_URL}"
