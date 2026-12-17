@@ -61,7 +61,7 @@ This version ships the following packages:
       - `v2.5.0 <https://github.com/eProsima/Fast-DDS-statistics-backend/releases/tag/v2.5.0>`__
       - v5.2.0
     * - Vulcanexus Fast DDS RMW
-      - `9.4.10 <https://github.com/eProsima/rmw_fastrtps/releases/tag/9.4.10>`__
+      - `9.4.12 <https://github.com/eProsima/rmw_fastrtps/releases/tag/9.4.12>`__
       - v6.0.0
     * - eProsima Dev Utils
       - `v1.5.4 <https://github.com/eProsima/dev-utils/releases/tag/v1.5.4>`__
