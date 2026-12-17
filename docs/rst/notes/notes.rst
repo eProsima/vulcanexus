@@ -14,6 +14,7 @@ The following table outlines the Vulcanexus releases and their support cycles:
 .. toctree::
     :hidden:
 
+    /rst/notes/lyrical/notes
     /rst/notes/kilted/notes
     /rst/notes/jazzy/notes
     /rst/notes/iron/notes
@@ -27,6 +28,10 @@ The following table outlines the Vulcanexus releases and their support cycles:
      - Latest Version
      - Release Date
      - EOL Date
+   * - :ref:`Lyrical Lanin <notes_lyrical_latest>`
+     - v6.0.0 (under development)
+     - TBD
+     - May 2031
    * - :ref:`Kilted Kolumbo <notes_kilted_latest>`
      - v5.2.0
      - September 2025

@@ -207,9 +207,9 @@ project_source_docs_dir = os.path.abspath("{}/rst".format(script_path))
 macros = {
     "DISTRO": "lyrical",
     "DISTRO_TITLE": "lyrical",
-    "DISTRO_TITLE_FULL": "Lyrical Luth",
+    "DISTRO_TITLE_FULL": "Lyrical Lanin",
     "REPOS_FILE_BRANCH": "lyrical",
-    "FASTDDS_BRANCH": "v3.6.2",
+    "FASTDDS_BRANCH": "v3.6.3",
     "PRODUCT": "ROS 2",
 }
 
