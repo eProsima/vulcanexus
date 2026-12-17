@@ -222,7 +222,7 @@ macros = {
 # Add any Sphinx extension module names here, as strings. They can be
 # extensions coming with Sphinx (named 'sphinx.ext.*') or your custom
 # ones.
-# ROS 2 documentation custom directives (short-description, showmeta)
+# ROS 2 documentation custom directives (short-description, showmeta, ros-related-articles)
 sys.path.insert(0, os.path.join(script_path, "ros2_documentation", "plugins"))
 extensions = [
     "notfound.extension",
@@ -237,6 +237,7 @@ extensions = [
     "short_description",
     "showmeta",
     "sphinx_adopters",
+    "ros_related_articles",
 ]
 
 try:
@@ -378,7 +379,7 @@ html_theme_options.update(download_json())
 html_use_smartypants = True
 
 html_css_files = [select_css(project_source_docs_dir), "adopters.css"]
-html_js_files = ["adopters.js", 'js/sidebar_scroll.js']
+html_js_files = ["adopters.js", "related_articles.js", 'js/sidebar_scroll.js']
 
 # The name for this set of Sphinx documents.
 # "<project> v<release> documentation" by default.
