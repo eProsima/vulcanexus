@@ -205,11 +205,12 @@ script_path = os.path.abspath(pathlib.Path(__file__).parent.absolute())
 project_source_docs_dir = os.path.abspath("{}/rst".format(script_path))
 
 macros = {
-    "DISTRO": "kilted",
-    "DISTRO_TITLE": "kilted",
-    "DISTRO_TITLE_FULL": "Kilted Kolumbo",
-    "REPOS_FILE_BRANCH": "kilted",
-    "FASTDDS_BRANCH": "v3.3.0",
+    "DISTRO": "lyrical",
+    "DISTRO_TITLE": "lyrical",
+    "DISTRO_TITLE_FULL": "Lyrical Lanin",
+    "REPOS_FILE_BRANCH": "lyrical",
+    "FASTDDS_BRANCH": "v3.6.3",
+    "PRODUCT": "ROS 2",
 }
 
 # -- General configuration ------------------------------------------------
@@ -221,6 +222,8 @@ macros = {
 # Add any Sphinx extension module names here, as strings. They can be
 # extensions coming with Sphinx (named 'sphinx.ext.*') or your custom
 # ones.
+# ROS 2 documentation custom directives (short-description, showmeta, ros-related-articles)
+sys.path.insert(0, os.path.join(script_path, "ros2_documentation", "plugins"))
 extensions = [
     "notfound.extension",
     "sphinx_copybutton",
@@ -231,6 +234,10 @@ extensions = [
     "sphinx.ext.todo",
     "sphinxcontrib.plantuml",
     'sphinxcontrib.mermaid',
+    "short_description",
+    "showmeta",
+    "sphinx_adopters",
+    "ros_related_articles",
 ]
 
 try:
@@ -371,7 +378,8 @@ html_theme_options.update(download_json())
 
 html_use_smartypants = True
 
-html_css_files = [select_css(project_source_docs_dir)]
+html_css_files = [select_css(project_source_docs_dir), "adopters.css"]
+html_js_files = ["adopters.js", "related_articles.js", 'js/sidebar_scroll.js']
 
 # The name for this set of Sphinx documents.
 # "<project> v<release> documentation" by default.
@@ -396,7 +404,7 @@ html_favicon = "rst/_static/css/imgs/vulcanexus_icon.ico"
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
 # so a file named "default.css" will overwrite the builtin "default.css".
-html_static_path = ["rst/_static"]
+html_static_path = ["ros2_documentation/source/_static", "rst/_static"]
 
 # Add any extra paths that contain custom files (such as robots.txt or
 # .htaccess) here, relative to this directory. These files are copied
@@ -582,7 +590,10 @@ texinfo_documents = [
 
 class RedirectFrom(Directive):
     has_content = True
-    template_name = "layout.html"
+    # Furo replaces any page rendered with "layout.html" by an error page
+    template_name = "redirect.html"
+    # Included documentation whose redirects are relative to its own source directory
+    source_dirs = ["ros2_documentation/source"]
     redirections = {}
 
     @classmethod
@@ -599,18 +610,30 @@ class RedirectFrom(Directive):
             return
 
         redirect_html_fragment = """
-            <link rel="canonical" href="{base_url}/{url}" />
             <meta http-equiv="refresh" content="0; url={url}" />
             <script>
                 window.location.href = '{url}';
             </script>
         """
-        redirections = {
-            os.path.splitext(os.path.relpath(document_path, app.srcdir))[
-                0
-            ]: redirect_urls
-            for document_path, redirect_urls in cls.redirections.items()
-        }
+        redirections = {}
+        for document_path, redirect_urls in cls.redirections.items():
+            canonical_url = os.path.splitext(
+                os.path.relpath(document_path, app.srcdir)
+            )[0]
+            # Skip redirects declared in included files that are not built as pages
+            if canonical_url not in app.env.all_docs:
+                continue
+            source_dir = next(
+                (
+                    source_dir
+                    for source_dir in cls.source_dirs
+                    if canonical_url.startswith(source_dir + "/")
+                ),
+                "",
+            )
+            redirections[canonical_url] = {
+                os.path.join(source_dir, redirect_url) for redirect_url in redirect_urls
+            }
         redirection_conflict = next(
             (
                 (canon_1, canon_2, redirs_1.intersection(redirs_2))
@@ -645,13 +668,17 @@ class RedirectFrom(Directive):
 
         for canonical_url, redirect_urls in redirections.items():
             for redirect_url in redirect_urls:
+                url = app.builder.get_relative_uri(redirect_url, canonical_url)
+                metatags = redirect_html_fragment.format(url=url)
+                if app.config.html_baseurl:
+                    metatags += '<link rel="canonical" href="{}/{}" />'.format(
+                        app.config.html_baseurl.rstrip("/"),
+                        app.builder.get_target_uri(canonical_url),
+                    )
                 context = {
-                    "canonical_url": os.path.relpath(canonical_url, redirect_url),
+                    "canonical_url": url,
                     "title": os.path.basename(redirect_url),
-                    "metatags": redirect_html_fragment.format(
-                        base_url=app.config.html_baseurl,
-                        url=app.builder.get_relative_uri(redirect_url, canonical_url),
-                    ),
+                    "metatags": metatags,
                 }
                 yield (redirect_url, context, cls.template_name)
 
