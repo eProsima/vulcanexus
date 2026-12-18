@@ -29,8 +29,8 @@ The following table outlines the Vulcanexus releases and their support cycles:
      - Release Date
      - EOL Date
    * - :ref:`Lyrical Lanin <notes_lyrical_latest>`
-     - v6.0.0 (under development)
-     - TBD
+     - v6.0.0
+     - December 2026
      - May 2031
    * - :ref:`Kilted Kolumbo <notes_kilted_latest>`
      - v5.2.0

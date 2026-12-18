@@ -3,10 +3,6 @@
 Lyrical Lanin (v6.0.0)
 ======================
 
-.. warning::
-
-    This version is under development and has not been released yet.
-
 This version ships the following packages:
 
 .. list-table::
