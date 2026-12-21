@@ -38,7 +38,7 @@ jobs:
       - name: Get minimum supported version of CMake
         uses: eProsima/eProsima-CI/external/get-cmake@v0
         with:
-          cmakeVersion: '3.24.4'
+          cmakeVersion: '3.31.6'
 
       - name: Install from sources
         run: |
