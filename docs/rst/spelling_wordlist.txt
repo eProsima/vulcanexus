@@ -99,6 +99,7 @@ kiB
 Kolumbo
 Kubernetes
 Lalancette
+Lanin
 latencies
 linux
 localhost
