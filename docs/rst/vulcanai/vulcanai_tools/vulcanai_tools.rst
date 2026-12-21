@@ -143,7 +143,7 @@ First, we instantiate the console registering the tools in the console:
 
 .. code-block:: bash
 
-    wget -O math_tools.py https://raw.githubusercontent.com/eProsima/vulcanexus/kilted/docs/resources/tutorials/vulcanai/tools_basic/math_tools.py && \
+    wget -O math_tools.py https://raw.githubusercontent.com/eProsima/vulcanexus/lyrical/docs/resources/tutorials/vulcanai/tools_basic/math_tools.py && \
     vulcanai_console --register-from-file math_tools.py
 
 Now, use the console terminal to interact with the VulcanAI agent and test the tools:
@@ -315,7 +315,7 @@ This example can be tested in the same way as before, but now using the modified
 
 .. code-block:: bash
 
-    wget -O math_tools_bb.py https://raw.githubusercontent.com/eProsima/vulcanexus/kilted/docs/resources/tutorials/vulcanai/tools_basic/math_tools_blackboard.py && \
+    wget -O math_tools_bb.py https://raw.githubusercontent.com/eProsima/vulcanexus/lyrical/docs/resources/tutorials/vulcanai/tools_basic/math_tools_blackboard.py && \
     vulcanai_console --register-from-file math_tools_bb.py
 
 A good rule of thumb is to use the *blackboard* for sharing data between tools when the data is complex or the input could be hard to interpret by the LLM.

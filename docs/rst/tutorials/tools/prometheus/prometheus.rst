@@ -21,12 +21,12 @@ Prerequisites
 Vulcanexus Tools
 ^^^^^^^^^^^^^^^^
 
-Ensure that the Vulcanexus installation includes Vulcanexus Tools (either ``vulcanexus-kilted-desktop``, ``vulcanexus-kilted-tools``, or ``vulcanexus-kilted-base``).
+Ensure that the Vulcanexus installation includes Vulcanexus Tools (either ``vulcanexus-lyrical-desktop``, ``vulcanexus-lyrical-tools``, or ``vulcanexus-lyrical-base``).
 Also, remember to source the environment in every terminal in this tutorial.
 
 .. code-block:: bash
 
-    source /opt/vulcanexus/kilted/setup.bash
+    source /opt/vulcanexus/lyrical/setup.bash
 
 Prometheus exporter
 ^^^^^^^^^^^^^^^^^^^

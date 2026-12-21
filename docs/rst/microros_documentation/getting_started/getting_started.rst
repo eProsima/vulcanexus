@@ -12,12 +12,12 @@ This tutorial provides step-by-step instructions to use Vulcanexus micro tools t
 Prerequisites
 -------------
 
-Ensure that the Vulcanexus installation includes Vulcanexus micro (either ``vulcanexus-kilted-desktop``, ``vulcanexus-kilted-micro``, or ``vulcanexus-kilted-base``).
+Ensure that the Vulcanexus installation includes Vulcanexus micro (either ``vulcanexus-lyrical-desktop``, ``vulcanexus-lyrical-micro``, or ``vulcanexus-lyrical-base``).
 Also, remember to source the environment in every terminal in this tutorial.
 
 .. code-block:: bash
 
-    source /opt/vulcanexus/kilted/setup.bash
+    source /opt/vulcanexus/lyrical/setup.bash
 
 
 Create a micro-ROS workspace
@@ -27,7 +27,7 @@ A workspace is a directory containing ROS 2 packages. Before using ROS 2, it's n
 
 .. code-block:: bash
 
-    source /opt/vulcanexus/kilted/setup.bash
+    source /opt/vulcanexus/lyrical/setup.bash
 
     # Best practice is to create a new directory for every new workspace.
     mkdir -p ~/microros_ws/src

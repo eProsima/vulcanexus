@@ -28,8 +28,8 @@ apt-cache policy | grep universe
 
 # This should print something similar to:
 #
-#  500 http://us.archive.ubuntu.com/ubuntu noble/universe amd64 Packages
-# release v=24.04,o=Ubuntu,a=noble,n=noble,l=Ubuntu,c=universe,b=amd64
+#  500 http://us.archive.ubuntu.com/ubuntu resolute/universe amd64 Packages
+# release v=26.04,o=Ubuntu,a=resolute,n=resolute,l=Ubuntu,c=universe,b=amd64
 #
 # Otherwise run
 
@@ -73,9 +73,9 @@ sudo apt update && sudo apt install -y \
 ##!
 
 ##LINUX_SOURCE_CLONE_ROS2_REPOS
-mkdir -p ~/vulcanexus_kilted/src
-cd ~/vulcanexus_kilted
-wget https://raw.githubusercontent.com/ros2/ros2/kilted/ros2.repos
+mkdir -p ~/vulcanexus_lyrical/src
+cd ~/vulcanexus_lyrical
+wget https://raw.githubusercontent.com/ros2/ros2/lyrical/ros2.repos
 vcs import src < ros2.repos
 ##!
 
@@ -88,7 +88,7 @@ rosdep install --from-paths src --ignore-src -y --skip-keys "fastcdr rti-connext
 
 ##LINUX_SOURCE_CLONE_VULCA
 cd ~
-cd vulcanexus_kilted
+cd vulcanexus_lyrical
 
 # Remove ROS 2 packages overridden by Vulcanexus
 rm -rf \
@@ -97,8 +97,8 @@ rm -rf \
     src/ros2/rosidl_dynamic_typesupport_fastrtps
 
 # Get Vulcanexus sources
-wget https://raw.githubusercontent.com/eProsima/vulcanexus/kilted/vulcanexus.repos
-wget https://raw.githubusercontent.com/eProsima/vulcanexus/kilted/colcon.meta
+wget https://raw.githubusercontent.com/eProsima/vulcanexus/lyrical/vulcanexus.repos
+wget https://raw.githubusercontent.com/eProsima/vulcanexus/lyrical/colcon.meta
 vcs import --force src < vulcanexus.repos
 
 # Avoid compilation of some documentation and demo packages
@@ -113,7 +113,7 @@ find src -type d \( -name 'rosidl_generator_rs' -o -name 'rosidl_typesupport_rs'
 ##!
 
 ##LINUX_SOURCE_VULCA_DEPS
-# Fast DDS Monitor and Shapes Demo require Qt6 on Ubuntu Noble.
+# Fast DDS Monitor and Shapes Demo require Qt6 on Ubuntu Resolute.
 # Install the QML modules as well so the Monitor can run after compilation.
 sudo apt update && sudo apt install -y \
     libasio-dev \
@@ -153,6 +153,6 @@ sudo apt update && sudo apt install -y \
 ##!
 
 ##LINUX_SOURCE_VULCA_COMPILE
-cd ~/vulcanexus_kilted
+cd ~/vulcanexus_lyrical
 colcon build
 ##!

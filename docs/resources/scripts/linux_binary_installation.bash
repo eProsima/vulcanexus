@@ -28,8 +28,8 @@ apt-cache policy | grep universe
 
 # This should print something similar to:
 #
-#  500 http://us.archive.ubuntu.com/ubuntu noble/universe amd64 Packages
-# release v=24.04,o=Ubuntu,a=noble,n=noble,l=Ubuntu,c=universe,b=amd64
+#  500 http://us.archive.ubuntu.com/ubuntu resolute/universe amd64 Packages
+# release v=26.04,o=Ubuntu,a=resolute,n=resolute,l=Ubuntu,c=universe,b=amd64
 #
 # Otherwise run
 
@@ -60,5 +60,5 @@ sudo apt update -y
 ##!
 
 ##LINUX_BINARY_VULCA_INSTALL
-sudo apt install -y vulcanexus-kilted-desktop
+sudo apt install -y vulcanexus-lyrical-desktop
 ##!

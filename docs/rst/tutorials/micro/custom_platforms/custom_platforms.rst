@@ -133,7 +133,7 @@ Once both files are ready, the micro-ROS library can be generated and built usin
 Creating a custom build script
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-A basic understanding on how to proceed can be extracted analyzing the code of the `custom library generation script <https://github.com/micro-ROS/micro_ros_setup/blob/kilted/config/generate_lib/generic/build.sh>`_ explained above.
+A basic understanding on how to proceed can be extracted analyzing the code of the `custom library generation script <https://github.com/micro-ROS/micro_ros_setup/blob/lyrical/config/generate_lib/generic/build.sh>`_ explained above.
 
 But in general the following points shall be taken into account:
 
