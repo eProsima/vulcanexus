@@ -1,0 +1,31 @@
+name: lyrical-binaries-ubuntu-26.04
+
+on:
+  workflow_dispatch:
+
+  pull_request:
+    branches:
+      - lyrical
+      - main
+
+  push:
+    branches:
+      - lyrical
+      - main
+
+  schedule:
+    - cron: '0 0 * * *'
+
+jobs:
+  ubuntu-install-from-binaries:
+    runs-on: ubuntu-26.04
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || 'lyrical'}}
+          submodules: 'recursive'
+
+      - name: Install from binaries
+        run: |
+          bash docs/resources/scripts/linux_binary_installation.bash
