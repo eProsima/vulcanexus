@@ -20,12 +20,12 @@ No additional developer tools are included with this basic installation.
 .. note::
 
     The binary package is called following the next convention ``vulcanexus-<version_name>-core`` being the ``version_name`` the corresponding adjective associated with the :ref:`specific release <release_notes>`.
-    For example, for Vulcanexus v5, ``version_name`` is ``kilted``.
+    For example, for Vulcanexus v6, ``version_name`` is ``lyrical``.
     Consequently, in order to install this package run the following command after setting up the repository as explained in the :ref:`installation guide <linux_binary_installation>`
 
         .. code-block:: bash
 
-            sudo apt install vulcanexus-kilted-core
+            sudo apt install vulcanexus-lyrical-core
 
 Vulcanexus Tools
 ----------------
@@ -44,12 +44,12 @@ Finally, :ref:`Fast DDS Spy <vulcanexus_fastddsspy>` is provided as a CLI intera
 .. note::
 
     The binary package is called following the next convention ``vulcanexus-<version_name>-tools`` being the ``version_name`` the corresponding adjective associated with the :ref:`specific release <release_notes>`.
-    For example, for Vulcanexus v5, ``version_name`` is ``kilted``.
+    For example, for Vulcanexus v6, ``version_name`` is ``lyrical``.
     Consequently, in order to install this package run the following command after setting up the repository as explained in the :ref:`installation guide <linux_binary_installation>`
 
         .. code-block:: bash
 
-            sudo apt install vulcanexus-kilted-tools
+            sudo apt install vulcanexus-lyrical-tools
 
 Vulcanexus Micro
 ----------------
@@ -65,12 +65,12 @@ Micro-ROS provides also a set of tools for integration within many build systems
 .. note::
 
     The binary package is called following the next convention ``vulcanexus-<version_name>-micro`` being the ``version_name`` the corresponding adjective associated with the :ref:`specific release <release_notes>`.
-    For example, for Vulcanexus v5, ``version_name`` is ``kilted``.
+    For example, for Vulcanexus v6, ``version_name`` is ``lyrical``.
     Consequently, in order to install this package run the following command after setting up the repository as explained in the :ref:`installation guide <linux_binary_installation>`
 
         .. code-block:: bash
 
-            sudo apt install vulcanexus-kilted-micro
+            sudo apt install vulcanexus-lyrical-micro
 
 .. _intro_metapackages_cloud:
 
@@ -87,12 +87,12 @@ To this end, :ref:`ROS 2 Router <vulcanexus_router>` is installed in this *Vulca
 .. note::
 
     The binary package is called following the next convention ``vulcanexus-<version_name>-cloud`` being the ``version_name`` the corresponding adjective associated with the :ref:`specific release <release_notes>`.
-    For example, for Vulcanexus v5, ``version_name`` is ``kilted``.
+    For example, for Vulcanexus v6, ``version_name`` is ``lyrical``.
     Consequently, in order to install this package run the following command after setting up the repository as explained in the :ref:`installation guide <linux_binary_installation>`
 
         .. code-block:: bash
 
-            sudo apt install vulcanexus-kilted-cloud
+            sudo apt install vulcanexus-lyrical-cloud
 
 Vulcanexus Simulation
 ---------------------
@@ -102,8 +102,12 @@ Webots allows to simulate real robotic environments providing examples of robot 
 
 .. note::
 
+    Vulcanexus Simulation is not available for Vulcanexus Lyrical, because Webots is not available for Ubuntu Resolute (26.04).
+
+.. note::
+
     The binary package is called following the next convention ``vulcanexus-<version_name>-simulation`` being the ``version_name`` the corresponding adjective associated with the :ref:`specific release <release_notes>`.
-    For example, for Vulcanexus v3, ``version_name`` is ``kilted``.
+    For example, for Vulcanexus v5, ``version_name`` is ``kilted``.
     Consequently, in order to install this package run the following command after setting up the repository as explained in the :ref:`installation guide <linux_binary_installation>`
 
         .. code-block:: bash
@@ -118,12 +122,12 @@ Vulcanexus Base
 .. note::
 
     The binary package is called following the next convention ``vulcanexus-<version_name>-base`` being the ``version_name`` the corresponding adjective associated with the :ref:`specific release <release_notes>`.
-    For example, for Vulcanexus v3, ``version_name`` is ``kilted``.
+    For example, for Vulcanexus v6, ``version_name`` is ``lyrical``.
     Consequently, in order to install this package run the following command after setting up the repository as explained in the :ref:`installation guide <linux_binary_installation>`
 
         .. code-block:: bash
 
-            sudo apt install vulcanexus-kilted-base
+            sudo apt install vulcanexus-lyrical-base
 
 Vulcanexus Desktop
 ------------------
@@ -135,9 +139,9 @@ This is the most complete *Vulcanexus* installation and it is intended for devel
 .. note::
 
     The binary package is called following the next convention ``vulcanexus-<version_name>-desktop`` being the ``version_name`` the corresponding adjective associated with the :ref:`specific release <release_notes>`.
-    For example, for Vulcanexus v3, ``version_name`` is ``kilted``.
+    For example, for Vulcanexus v6, ``version_name`` is ``lyrical``.
     Consequently, in order to install this package run the following command after setting up the repository as explained in the :ref:`installation guide <linux_binary_installation>`
 
         .. code-block:: bash
 
-            sudo apt install vulcanexus-kilted-desktop
+            sudo apt install vulcanexus-lyrical-desktop

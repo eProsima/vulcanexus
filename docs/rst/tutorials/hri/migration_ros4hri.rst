@@ -36,7 +36,7 @@ The primary differences between ROS4HRI and Vulcanexus HRI packages are summariz
 - **Message Aggregation**: Vulcanexus HRI supports message aggregation, allowing multiple instances of the same entity type to be published in a single message, further reducing the overhead of DDS communication.
 - **Reduced Complexity**: The simplified architecture of Vulcanexus HRI leads to **easier code maintenance**, **improved performance**, and **scalability** in scenarios with multiple detected humans.
 - **Simplified Discovery**: With fewer DDS entities, the discovery process is more efficient, leading to **reduced network traffic** and **lower resource consumption**.
-- **ROS 2 Kilted and Jazzy Support**: Vulcanexus HRI packages are designed to be compatible with the latest ROS 2 distributions, ensuring long-term support and access to new features.
+- **ROS 2 Lyrical, Lyrical and Jazzy Support**: Vulcanexus HRI packages are designed to be compatible with the latest ROS 2 distributions, ensuring long-term support and access to new features.
 
 Besides these architectural differences, the APIs of the Vulcanexus HRI packages have been designed to replicate ROS4HRI APIs as much as possible, minimizing the effort required for migration.
 

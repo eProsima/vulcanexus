@@ -6,12 +6,10 @@ on:
   pull_request:
     branches:
       - kilted
-      - main
 
   push:
     branches:
       - kilted
-      - main
 
   schedule:
     - cron: '0 0 * * *'

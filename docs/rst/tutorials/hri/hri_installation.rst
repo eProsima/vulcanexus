@@ -44,7 +44,7 @@ To do so, run a Docker container from the Vulcanexus base image and execute the 
 
 .. code-block:: bash
 
-   docker run -it --name vulcanexus_hri_container eprosima/vulcanexus:kilted-base bash
+   docker run -it --name vulcanexus_hri_container eprosima/vulcanexus:lyrical-base bash
 
    # Inside the container terminal
    install_hri

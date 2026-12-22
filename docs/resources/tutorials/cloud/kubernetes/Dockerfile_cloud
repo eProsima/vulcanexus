@@ -1,9 +1,9 @@
-FROM ubuntu-vulcanexus-cloud:kilted
+FROM ubuntu-vulcanexus-cloud:lyrical
 
 # Install demo-nodes-cpp
-RUN source /opt/vulcanexus/kilted/setup.bash && \
+RUN source /opt/vulcanexus/lyrical/setup.bash && \
     apt update && \
-    apt install -y ros-kilted-demo-nodes-cpp
+    apt install -y ros-lyrical-demo-nodes-cpp
 
 COPY ./run.bash /
 RUN chmod +x /run.bash

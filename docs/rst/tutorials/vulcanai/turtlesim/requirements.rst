@@ -13,7 +13,7 @@ If you haven't installed them yet, please refer to the :ref:`Vulcanexus Installa
 .. code-block:: bash
 
     sudo apt update && \
-    sudo apt install ros-kilted-turtlesim
+    sudo apt install ros-lyrical-turtlesim
 
 Although not mandatory, it is recommended to go through the :ref:`VulcanAI Tools <vulcanai_tools>` tutorial to familiarize yourself with the concept of *tools* in VulcanAI, as they are essential for creating custom functionalities and extending VulcanAI's capabilities, tailoring them to control TurtleSim.
 
